@@ -30,7 +30,6 @@ flowchart LR
 | Real-time systems | Session creation, signaling, peer communication and asynchronous feedback | [Podium](https://github.com/yashwanthmk11/gd-platform) |
 | Full-stack products | Tracking, search, financial records, access control and data visualisation | [Gym](https://github.com/yashwanthmk11/Gym-Application) · [Campus Rooms](https://github.com/yashwanthmk11/Student-Room-Rentals) · [Finance](https://github.com/yashwanthmk11/Finance-Tracker) |
 | Delivery automation | Maven packaging, Docker images, Jenkins pipeline stages, Linux/AWS deployment | [Jenkinsfile](https://github.com/yashwanthmk11/springboot-employee-crud-devops/blob/main/Jenkinsfile) · [Dockerfile](https://github.com/yashwanthmk11/springboot-employee-crud-devops/blob/main/Dockerfile) |
-| Interactive state | Canvas game loop, collision and progression, keyboard/touch input, local saves | [AFTERWAKE](https://github.com/yashwanthmk11/afterwake-prototype) |
 
 ## Three engineering decisions
 
@@ -82,12 +81,13 @@ The repository's 11 checks and isolated Chromium keyboard tests passed. Full 3D 
 
 </details>
 
+**Forked project:** [AFTERWAKE](https://github.com/yashwanthmk11/afterwake-prototype) — modifications to an existing game project; not original authorship.
+
 ## Public engineering ledger
 
 <!-- ENGINEERING_LEDGER_BEGIN -->
 | Last commit (UTC) | Public project | Verified change | Source |
 |:--|:--|:--|:--|
-| 2026-11-19 | AFTERWAKE | first commit | [362dadf](https://github.com/yashwanthmk11/afterwake-prototype/commit/362dadf019b4c90e70da32e322448ca794f87aa6) |
 | 2026-10-11 | Podium | Update project structure, version, and documentation for Podium platform | [8ad7f1b](https://github.com/yashwanthmk11/gd-platform/commit/8ad7f1bb8898a890dbccfbf90c6f940f87720060) |
 | 2026-08-09 | Gym Tracker | feat&#58; implement comprehensive dashboard UI and backend authentication infrastructure | [89506f9](https://github.com/yashwanthmk11/Gym-Application/commit/89506f9debf5410738292418112b43d2846b147c) |
 | 2026-05-21 | Employee Service | changes | [e87b9f6](https://github.com/yashwanthmk11/springboot-employee-crud-devops/commit/e87b9f6034106216907db45545fdcb313b04cde5) |
@@ -99,7 +99,7 @@ The repository's 11 checks and isolated Chromium keyboard tests passed. Full 3D 
 <sub>Source-linked snapshot · changes only when public source metadata changes.</sub>
 <!-- ENGINEERING_LEDGER_END -->
 
-The ledger reads actual public repository revisions and the designated open-source pull request. Private projects, commit authors’ personal details and this profile’s own generated commits are excluded. [Generator](scripts/refresh_profile.py) · [Regression tests](tests/test_refresh_profile.py). Refresh on demand with `python scripts/refresh_profile.py`; no fabricated counts or activity. An [optional workflow example](examples/engineering-ledger.workflow.yml) is included but not activated.
+The ledger reads actual revisions from my selected original public projects and the designated open-source pull request. Forked projects are excluded from the original-project ledger. Private projects, commit authors’ personal details and this profile’s own generated commits are excluded. [Generator](scripts/refresh_profile.py) · [Regression tests](tests/test_refresh_profile.py). Refresh on demand with `python scripts/refresh_profile.py`; no fabricated counts or activity. An [optional workflow example](examples/engineering-ledger.workflow.yml) is included but not activated.
 
 ## Technical working set
 
