@@ -9,27 +9,19 @@ I build end-to-end systems around a practical problem: how people interact with 
 
 ## Engineering map
 
+Three representative implementation paths from my public projects, rather than one fictional shared architecture.
+
 ```mermaid
 flowchart LR
-    subgraph PROD["Product systems"]
-        GT["Gym Tracker"]
-        CR["Campus Rooms"]
-        FT["Finance Tracker"]
-    end
-    subgraph RT["Real-time & interaction"]
-        PD["Podium"]
-        AW["AFTERWAKE"]
-    end
-    subgraph BE["Backend & infrastructure"]
-        ES["Employee service"]
-        CD["Jenkins → Docker"]
-        ES --> CD
-    end
-    PROD --> API["REST + persistent state"]
-    RT --> STATE["Event-driven state"]
-    BE --> API
-    API --> DB["MongoDB / MySQL / PostgreSQL / localStorage"]
-    STATE --> DB
+    U["React interface"] --> API["REST API"] --> DATA["Domain data"]
+    ROOM["Podium room"] --> SIG["Socket.IO signaling"] --> MEDIA["WebRTC peers"]
+    GIT["Git source"] --> CI["Jenkins / Maven"] --> RUN["Docker runtime"]
+    classDef entry fill:#172b40,stroke:#487595,color:#eaf4ff,stroke-width:1px
+    classDef logic fill:#203d50,stroke:#5996a9,color:#eefbff,stroke-width:1px
+    classDef output fill:#1a3f3c,stroke:#4b9b8f,color:#ecfff9,stroke-width:1px
+    class U,ROOM,GIT entry
+    class API,SIG,CI logic
+    class DATA,MEDIA,RUN output
 ```
 
 | Engineering domain | What I can implement | Working evidence |
