@@ -19,6 +19,7 @@ PROJECTS = (
     ("Gym-Application", "Gym Tracker"),
     ("Student-Room-Rentals", "Campus Rooms"),
     ("Finance-Tracker", "Finance Tracker"),
+    ("afterwake-prototype", "AFTERWAKE"),
 )
 PUBLIC_PR = ("madhavzanwar", "pccoe-campus-walk", 43)
 START = "<!-- ENGINEERING_LEDGER_BEGIN -->"
